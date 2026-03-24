@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <title>My Digital CV</title>
+    <meta
+        name="description"
+        content="Digital CV of Daniel Flores, an aspiring software engineer at Springboard."
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600&display=swap"
+        rel="stylesheet"
+    >
+    <link
+        rel="stylesheet"
+        href="cvstyles.css"
+    >
+  </head>
+
+  <script>
+    function toggleProjects() {
+      const projectsList = document.getElementById("projects-list");
+      const toggleButton = document.querySelector(".projects-toggle");
+
+      if (projectsList.style.display === "none") {
+        projectsList.style.display = "block";
+        toggleButton.textContent = "Projects  ▲";
+      } else {
+        projectsList.style.display = "none";
+        toggleButton.textContent = "Projects ▼";
+      }
+    }
+  </script>
+
+  <body>
+    <header>
+      <!-- Introduction -->
+      <section>
+        <div class="image-container">
+          <img
+              src="data:image/jpeg;base64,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" alt="My picture that turned out better than expected" 
+              width="300", class="border-dotted"
+              alt="Picture of Me"
+              width="100"
+              class="border-dotted"
+          >
+        </div>
+
+        <div class="name-container">
+          <h1>Daniel Flores</h1>
+        </div>
+
+        <div class="information-container">
+          <p>Email: <a href="dannyfloresibarra@gmail.com">dannyfloresibarra@gmail.com</a></p>
+          <p>Phone: (507) 269-8281</p>
+        </div>
+      </section>
+    </header>
+    <main>
+        <!-- I don't like how close this summary portion is to the sample's summary so I'll add diversity in other parts -->
+         <section>
+            <h2 class="section-title">Summary</h2>
+                <p>Aspiring software engineer skilled in problem solving and puzzles. Experienced in teaching students and breaking down complex concepts. Currently, advancing through Springboard's Software Engineering Career Track and seeking a role to challenge my abilities to build upon my skills & experience</p>
+        </section>
+
+        <section>
+            <h2 class="section-title">Technologies</h2>
+            <ul>
+                <!-- Listing these itemss from the perspective of having completed the Career Track
+                 I didn't know what to write so I hovered over each module in the curriculum
+                 and stored whatever I saw that looked professional in an Unordered List -->
+                <li>HTML and CSS</li>
+                <li>JavaScript & C#</li>
+                <li>Next.js & React.js</li>
+                <li>Node & Express</li>
+                <li>MERN Stack</li>
+            </ul>
+        </section>  
+        <section>
+        <article class="projects-section">
+            <h2 class="projects-toggle" onclick="toggleProjects()">Projects ▼</h2>
+                <div id="projects-list">
+                <article>
+                        <h3><a href="https://www.chess.com">Penance Chess</a></h3>
+                    <p>The world renown strategy board game played by many, but with a brutal twist. <em>"You will <strong>NEVER</strong> see chess the same way again."</em></p>
+                    <img class="project-img" src="https://miro.medium.com/v2/resize:fit:1400/1*woPPgdwkmGMi3XtD6gU5MQ.png" alt="A pawn on a chessboard" width="300">
+                </article>
+
+                <article>
+                    <h3><a href="https://izayakaban.github.io/HoloGifGenerator/">Hololive Gif Generator</a></h3>
+                    <p>This fun webpage is a Hololive-themed gif generator. Use it to find quality gifs related to the best online idol and content group!</p>
+                    <img class="project-img" src="https://64.media.tumblr.com/095318fd7179ebc2ae7630f5f9b43b08/81dc912cde9331b1-7d/s540x810/741e71abc947d54f5879fe9571b0af689a2c883b.gifv" alt="Coming Soon Image" width="300">
+                </article>
+
+                <article>
+                    <h3><a href="https://www.marthastewart.com/thmb/ydb72PshpSGZ7rmxkEeZSTZNfus=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/how-to-grow-potatoes-copy-0102-0f6257d42ee84919993eb5cc5c0d829a.jpg">Pending Project #2</a></h3>
+                    <p>This project space will be filled after more time is spent advancing through my curriculum</p>
+                    <img class="project-img" src="https://i5.walmartimages.com/seo/Green-Giant-Season-Grill-Potato-Intro_1935136a-1e17-4b5f-8d6a-b362a07e7163.03d5778a809fbcaa05e17582053f6cf0.jpeg" alt="Coming Soon Image" width="300">
+                </article>
+                </div>
+        </article>
+        </section>
+        
+        <section>
+        <table class="hobbies-table">
+        <caption class="hobbies-title"><strong>Other Hobbies</strong></caption>
+        <thead>
+            <tr>
+                <th>Hobbies</th>
+                <th>Experience</th>
+            </tr>
+        </thead>
+        
+        <tbody>
+            <tr>
+                <td>Violin</td>
+                <td>17 Years</td>
+            <tr>
+                <td>Writing</td>
+                <td>4 Years</td>
+            </tr>
+            <tr>
+                <td>Game Development</td>
+                <td>5 Years</td>
+            </tr>
+            <tr>
+                <td>Martial Arts</td>
+                <td>11 Years</td>
+            </tr>
+            <tr>
+                <td>Indoor Climbing</td>
+                <td>6 Months</td>
+            </tr>
+        </tbody>
+
+        
+    </table>
+        </section>
+
+    <br>
+    <br>
+    
+
+    <h2 class="contact-title">Contact</h2>
+
+    <div class="contact-layout">
+
+        <!-- LEFT: Info Form -->
+        <div class="form-left">
+            <label>Name</label><br>
+            <input type="text" name="name"><br>
+
+            <label>Email</label><br>
+            <input type="email" name="email"><br>
+
+            <label>Message</label><br>
+            <textarea name="message"></textarea><br>
+        </div>
+
+        <!-- CENTER: Radio Buttons -->
+        <div class="form-center">
+            <p><strong>Reason for Contact</strong></p>
+
+            <label>
+                <input type="radio" name="reason"> Job Opportunity
+            </label><br>
+
+            <label>
+                <input type="radio" name="reason"> Collaboration
+            </label><br>
+
+            <label>
+                <input type="radio" name="reason"> Other
+            </label>
+        </div>
+
+        <!-- RIGHT: Meeting Section -->
+        <div class="form-right">
+            <p><strong>When would you like to meet?</strong></p>
+
+            <input type="date"><br><br>
+
+            <input type="time">
+        </div>
+
+    </div>
+
+    <br>
+    <button>Submit</button>
+
+
+    
+    </form>
+    </main>
+</body>
+</html>
